@@ -5,7 +5,7 @@
 * [Intoduction to SciWorCS Editor Panels](https://github.com/pseudoPixels/SciWorCS/wiki)
 * [Composing and Running Your First SciWorCS Workflow](https://github.com/pseudoPixels/SciWorCS/wiki)
 * [Plugging-in New Module to SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
-* [Collaboration in SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [Collaborative Workflow Composition with SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
 
 **Installation**
 * [Install SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
