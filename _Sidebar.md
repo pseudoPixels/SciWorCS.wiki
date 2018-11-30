@@ -2,6 +2,7 @@
 * [Home](https://github.com/pseudoPixels/SciWorCS/wiki)
 
 **User Manual**
+* [Intoduction to SciWorCS Editor Panels](https://github.com/pseudoPixels/SciWorCS/wiki)
 * [Composing and Running Your First SciWorCS Workflow](https://github.com/pseudoPixels/SciWorCS/wiki)
 * [Plugging-in New Module to SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
 * [Collaboration in SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
