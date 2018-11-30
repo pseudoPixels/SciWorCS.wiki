@@ -3,4 +3,12 @@
 
 **User Manual**
 * [Composing and Running Your First SciWorCS Workflow](https://github.com/pseudoPixels/SciWorCS/wiki)
-* [Adding New Module to SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [Plugging-in New Module to SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [Collaboration in SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+
+**Installation**
+* [Install SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+
+**Contributing**
+* [Contribution Instruction](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [Code of Conduct](https://github.com/pseudoPixels/SciWorCS/wiki)
