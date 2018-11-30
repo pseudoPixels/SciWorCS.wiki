@@ -10,5 +10,5 @@
 * [Install SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
 
 **Contributing**
+* [Code of Conduct](https://github.com/pseudoPixels/SciWorCS/wiki/Code-of-Conduct)
 * [Contribution Instruction](https://github.com/pseudoPixels/SciWorCS/wiki)
-* [Code of Conduct](https://github.com/pseudoPixels/SciWorCS/wiki)
