@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/Images/g7259.png" width="50%" title="CloneCognition">
+  <img src="https://github.com/pseudoPixels/SciWorCS/blob/master/docs/Images/g7259.png" width="50%" title="CloneCognition">
 </p>
 
 # SciWorCS
