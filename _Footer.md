@@ -1,1 +1,1 @@
-<p align="center"> **SciWorCS** - Collaborative Scientific Workflow Management System</p>
+<p align="center"> <b>SciWorCS</b> - Collaborative Scientific Workflow Management System</p>
