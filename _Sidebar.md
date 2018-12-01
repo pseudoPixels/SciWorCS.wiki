@@ -8,7 +8,7 @@
 * [Collaborative Workflow Composition with SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
 
 **Installation**
-* [Install SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [Install SciWorCS](https://github.com/pseudoPixels/SciWorCS/wiki/SciWorCS-Installation)
 
 **Contributing**
 * [Code of Conduct](https://github.com/pseudoPixels/SciWorCS/wiki/Code-of-Conduct)
