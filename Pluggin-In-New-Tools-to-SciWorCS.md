@@ -82,4 +82,9 @@ The above Listing demonstrates a sample implementation of _Support Vector Machin
 
 The above Listing demonstrates the corresponding abstract module definition file. The XML definition file is enclosed inside a root tag -- _SciWorCS_. Lines 2-8 lists the set of input datasets for the tool inside the tag -- _tooInputs_. Though for this particular example, the tool takes only a single input dataset, in cases there can  have multiple input dataset references in SciWorCS tools. The output references also maintains a similar structures as demonstrated in Lines 10-16. The corresponding reference variables. The labels for the input and output dataset references are used for generating and rendering corresponding interfaces of the tools. The defined data formats are used for discovering the available data source from the repository and data link compatibility while connecting multiple tools composing SciWorCS workflows. The tool configuration as depicted in Lines 18-30 in the definition file is also referred and bound with the source codes of the tool. Finally, the tool documentation (e.g., Lines 32-34) contains the information about the tool and its usage instructions for others in the collaborative group. 
 
-Fig. \ref{fig:SciWorCS_arch_tool_plugin_interface} illustrates the SciWorCS interface for plugging-in the tool (e.g., comprising module source and definition file) to the toolbox. The integrated tools appear in the toolbox\xdash[1em]which can be used as discrete computational unit or as steps towards workflow composition (e.g., as presented in Section \ref{subsec:dag_formation}). 
+
+<p align="center">
+  <img src="https://github.com/pseudoPixels/SciWorCS/blob/master/docs/Images/tool_plugin.png" width="95%" title="SciWorCS">
+</p>
+
+The above figure illustrates the SciWorCS interface for plugging-in the tool (e.g., comprising module source and definition file) to the toolbox as described above. The integrated tools appear in the toolbox -- which can be used as discrete computational unit or as steps towards workflow composition.
