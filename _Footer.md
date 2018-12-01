@@ -1,1 +1,1 @@
-<p align="center"> <b>SciWorCS</b> - Collaborative Scientific Workflow Management System</p>
+<p align="center"> <b>SciWorCS</b> - Copyright (c) 2018 Golam Mostaeen</p>
