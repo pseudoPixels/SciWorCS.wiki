@@ -13,3 +13,4 @@
 **Contributing**
 * [Code of Conduct](https://github.com/pseudoPixels/SciWorCS/wiki/Code-of-Conduct)
 * [Contribution Instruction](https://github.com/pseudoPixels/SciWorCS/wiki)
+* [License](https://github.com/pseudoPixels/SciWorCS/wiki/license)
