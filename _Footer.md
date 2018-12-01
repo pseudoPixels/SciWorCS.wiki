@@ -1,1 +1,1 @@
-<p align="center"> <b>SciWorCS</b> - Copyright (c) 2018 Golam Mostaeen</p>
+<p align="center"> <b>SciWorCS</b></p>
