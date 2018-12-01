@@ -1,35 +1,35 @@
 SciWorCS architecture provides a plugin based framework for integrating new computational modules or tools to the toolbox. The integrated tools are independent and easily portable discrete unit of computation which can shared among collaborators and used in different steps towards composing the collaborative workflow as per the requirements. SciWorCS is currently implemented in Python, so any modular computational unit written in Python can be integrated as tool to it. Besides, any modular software packages that can be run from command line, can also be integrated to the SciWorCS toolbox making a Python wrapper for the corresponding software package. An abstract tool definition file \xdash[1em]comprising the reference variable for input and output binding with the modular source, allowed set of configurations for the execution tuning, and documentation are plugged in to the SciWorCS along with corresponding source code of the software package. SciWorCS automatically generates and renders a simple and intuitive interface from the tool definition. The abstract interface layers enable easier portability and serving the tools among collaborators of the group. In addition to tuning the tool from the abstract-level configurations, SciWorCS allow more granular tuning from the source as per the requirements of the specific data analysis task. However, such granular access to the tool source is controlled by the user role as discussed in Chapter \ref{chapter:role_based_access_control}.\\
 
 ```
-############################### Required Imports ###############################
-#importing required data structures
-import numpy as np
-import pandas as pd
-#importing Support vector machines from Scikit-Learn
-from sklearn.svm import SVC
-from sklearn.model_selection import cross_val_score
-
-
-########################## Reference Input Dataset ########################## 
-#loading reference dataset
-dataset = pd.read_csv(csv_dataset_path)
-#feature set and corresponding target variable
-X = dataset[featureSet]
-y = dataset[target]
-
-
-########################## Classifier Configuration ########################## 
-#configuring the classifier
-classifier = SVC(kernel = kernel_type, random_state = 0)
-# Applying n-Fold Cross Validation for the classifier
-accuracies = cross_val_score(estimator = classifier, X=X , y=y , cv = n)
-
-
-########################## Write to Reference Dataset ########################## 
-#writing out some classification statistics to the module reference output
-with open(SVM_classification_stats, "w+") as thisModuleOutput:
-    thisModuleOutput.write("SVM:\n = = >\n")
-    thisModuleOutput.write("Classification Accuracy: " + str(round(accuracies.mean()*100,2)) +  " %" )
+1 ############################### Required Imports ###############################
+2 #importing required data structures
+3 import numpy as np
+4 import pandas as pd
+5 #importing Support vector machines from Scikit-Learn
+6 from sklearn.svm import SVC
+7 from sklearn.model_selection import cross_val_score
+8
+9
+10 ########################## Reference Input Dataset ########################## 
+11 #loading reference dataset
+12 dataset = pd.read_csv(csv_dataset_path)
+13 #feature set and corresponding target variable
+14 X = dataset[featureSet]
+15 y = dataset[target]
+16
+17
+18 ########################## Classifier Configuration ########################## 
+19 #configuring the classifier
+20 classifier = SVC(kernel = kernel_type, random_state = 0)
+21 # Applying n-Fold Cross Validation for the classifier
+22 accuracies = cross_val_score(estimator = classifier, X=X , y=y , cv = n)
+23
+24
+25 ########################## Write to Reference Dataset ########################## 
+26 #writing out some classification statistics to the module reference output
+27 with open(SVM_classification_stats, "w+") as thisModuleOutput:
+28     thisModuleOutput.write("SVM:\n = = >\n")
+29     thisModuleOutput.write("Classification Accuracy: " + str(round(accuracies.mean()*100,2)) +  " %" )
 ```
 
 
