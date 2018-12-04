@@ -8,8 +8,8 @@ Different **Quality Control (QC)** tools are widely used in the field of Bioinfo
 
 
 ## The Workflow Composition in SciWorCS
-As SciWorCS is a collaborative SWfMSs, it uses access control techniques to manage _Read and Write_ access on the workflow components by users. Hence, you first need to get Write access for any Write access on SciWorCS workflow for any workflow component update, such as composition. Assuming you are logged in to a SciWorCS instance,you need to get Write access (e.g., turn) as shown in the following image: 
+As SciWorCS is a collaborative SWfMSs, it uses access control techniques to manage _Read and Write_ access on the workflow components by users. Hence, you first need to get Write access for any Write access on SciWorCS workflow for any workflow component update, such as composition. Assuming you are logged in to a SciWorCS instance,you need to get Write access (e.g., turn). Click on the tools panel icon - <img src="https://github.com/pseudoPixels/SciWorCS/blob/master/docs/Images/icon.png" width="5%" title="icon"> - to get access control window as illustrated in the following image. Click on the 'Request Floor' to request write access.
 
 <p align="center">
-  <img src="https://github.com/pseudoPixels/SciWorCS/blob/master/docs/Images/getTurn.png" width="60%" title="CloneCognition">
+  <img src="https://github.com/pseudoPixels/SciWorCS/blob/master/docs/Images/getTurn.png" width="75%" title="CloneCognition">
 </p>
