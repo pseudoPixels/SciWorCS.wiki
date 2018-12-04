@@ -1,0 +1,1 @@
+A sample instance of SciWorCS is available [here](http://p2irc-cloud.usask.ca/SciWorCS). This instance of SciWorCS uses CAS authentication (UofS, Canada). You will be asked to provide your NSID and password for validation.
